@@ -1,6 +1,7 @@
 # Welcome to PhatPKG
 
 **PhatPKG** is a macOS utility that creates universal installer packages from separate ARM64 (Apple Silicon) and Intel x86_64 applications. Instead of distributing two different installers, you can create one "phat" package that automatically installs the correct version based on the user's Mac architecture.
+
 ![PhatPKG Logo](images/phatpkg-logo.png)
 
 ## What PhatPKG Does
