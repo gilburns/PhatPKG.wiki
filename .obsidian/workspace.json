@@ -170,7 +170,9 @@
   },
   "active": "4acf8b41340c3758",
   "lastOpenFiles": [
+    "CLI-Guide.md",
     "GUI-Guide.md",
+    "Home.md",
     "images/gui-success.png",
     "images/gui-processing.png",
     "images/gui-make-it-phat.png",
@@ -178,9 +180,7 @@
     "images/gui-arm64-selection.png",
     "images/gui-intel-selection.png",
     "images/gui-main-window.png",
-    "CLI-Guide.md",
     "images/cli-terminal-example.png",
-    "Home.md",
     "images/phatpkg-logo.png",
     "images"
   ]

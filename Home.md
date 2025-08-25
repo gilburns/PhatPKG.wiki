@@ -58,8 +58,6 @@ Ideal for automation, CI/CD pipelines, and power users who prefer the terminal.
 
 ## Example Workflow
 
-![Workflow Diagram](images/phatpkg-workflow.png)
-
 1. **Prepare** your ARM64 and Intel versions of your app
 2. **Launch** PhatPKG (GUI) or run `phatpkg` (CLI)
 3. **Select** your input files (local files or URLs)

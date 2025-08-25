@@ -11,8 +11,6 @@ This guide walks you through using PhatPKG's graphical interface to create unive
 
 ### 2. Understanding the Interface
 
-![GUI Interface Breakdown](images/gui-interface-breakdown.png)
-
 The PhatPKG window contains:
 - **Apple Arm64 Source** - Your ARM64/Apple Silicon app
 - **Intel x86_64 Source** - Your Intel-based app  
